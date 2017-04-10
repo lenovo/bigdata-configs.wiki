@@ -8,7 +8,7 @@ There are two options for downloading these configs, and one tempting option tha
 
     `git pull`
 
-2. If you are not comfortable with "git" (or maybe even have no idea [what this git thing is](https://en.wikipedia.org/wiki/Git)), then just download the latest version of all of the configs as a zip file: [bigdata-configs-master.zip](https://github.com/lenovo/bigdata-configs/archive/master.zip)
+2. If you are not comfortable with "git" (or maybe even have no idea [what this git thing is](https://en.wikipedia.org/wiki/Git)), then just download the latest version of all of the configs as a zip file from the [releases page](https://github.com/lenovo/bigdata-configs/releases). _(Just click on the "zip" or "tar.gz" icon for the latest version.  You always want the latest version.)_
 
 3. Even though it is tempting, trying to download an .xml file directly may cause it to be modified by your browser (and corrupted from x-config's perspective).
 
